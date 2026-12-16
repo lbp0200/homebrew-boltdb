@@ -1,26 +1,26 @@
 class Boltdb < Formula
   desc "Redis-compatible key-value database with 100TB storage"
   homepage "https://github.com/lbp0200/BoltDB"
-  version "8.61.0"
+  version "8.62.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/lbp0200/BoltDB/releases/download/v8.61.0/boltDB-v8.61.0-darwin-arm64"
-      sha256 "a30307f81c4f8333464b9e5fbb988eefada82f9ca7b3e46026a8bb13e8e347f0"
+      url "https://github.com/lbp0200/BoltDB/releases/download/v8.62.0/boltDB-v8.62.0-darwin-arm64"
+      sha256 "43ffc49e0af23764b8305e507271af8f27325dadf1448a0c3f1d1ce357650302"
     else
-      url "https://github.com/lbp0200/BoltDB/releases/download/v8.61.0/boltDB-v8.61.0-darwin-amd64"
-      sha256 "5c720ecd1ce44de66658c69b1abfaef6d43f07bedde09324afd802c67dd09cdc"
+      url "https://github.com/lbp0200/BoltDB/releases/download/v8.62.0/boltDB-v8.62.0-darwin-amd64"
+      sha256 "120516aaf2d4fbaf8ad5d1e885db4a5ce3a2c30f63b9b1876c7ff868a526a2ca"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/lbp0200/BoltDB/releases/download/v8.61.0/boltDB-v8.61.0-linux-arm64"
-      sha256 "4ea17645c87281b6728e1b368fc3232cd5bc0746c6425b94adbd299695c71db2"
+      url "https://github.com/lbp0200/BoltDB/releases/download/v8.62.0/boltDB-v8.62.0-linux-arm64"
+      sha256 "65546e75360acf91e190b433a399e8dc596e5599ef4d710cefdd40442c5acf0f"
     else
-      url "https://github.com/lbp0200/BoltDB/releases/download/v8.61.0/boltDB-v8.61.0-linux-amd64"
-      sha256 "3ad92680e19f24c6aef8c60c352dcc4f682d1adbb7d03fa58f004796312777cd"
+      url "https://github.com/lbp0200/BoltDB/releases/download/v8.62.0/boltDB-v8.62.0-linux-amd64"
+      sha256 "d5ce5ec623503a15615520d18e68db5fd4511687f2c99c6c02c1ff194fdf5bab"
     end
   end
 
